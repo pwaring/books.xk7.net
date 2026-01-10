@@ -1,0 +1,25 @@
+{% extends 'base.twig' %}
+{% block content %}
+  <h2>Recently read</h2>
+    <p>These are the 10 most recently read books.</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Authors</th>
+        <th>Year Finished</th>
+        <th>Stars</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for book in books %}
+        <tr>
+          <td>{{ book.title }}</td>
+          <td>{{ book.author_names }}</td>
+          <td>{{ book.year_finished }}</td>
+          <td>{{ book.stars }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}

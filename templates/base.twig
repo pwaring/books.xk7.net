@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul's books</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="simple.css">
+  </head>
+  <body>
+    <header>
+      <h1><a href="/">Paul's books</a></h1>
+      <nav>
+        <a href="#">About</a>
+      </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+      Books read by <a href="https://www.roguetory.org.uk/">Paul Waring</a><br>
+      <a href="https://github.com/pwaring/books.xk7.net">Source code available on GitHub</a>
+    </footer>
+    {% block javascript %}{% endblock %}
+  </body>
+</html>
