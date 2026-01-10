@@ -50,7 +50,6 @@ if ($book !== null) {
         'book.twig',
         [
             'book' => $book,
-            'sources' => $sources,
         ]
     );
 } else {

@@ -42,4 +42,6 @@ $sources = [
     'book_club_buc' => 'Book club (Bury Unitarian Church)',
     'book_club_walking' => 'Book club (Walking)',
     'present' => 'Present',
+    'work' => 'Work',
 ];
+$twig->addGlobal('sources', $sources);

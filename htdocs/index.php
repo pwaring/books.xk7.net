@@ -9,6 +9,7 @@ $sql = <<<SQL
         b.id,
         b.title,
         b.year_finished,
+        b.source,
         b.stars,
         (
             SELECT
