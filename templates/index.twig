@@ -20,7 +20,7 @@
           <td>{{ book.author_names }}</td>
           <td>{{ book.year_finished }}</td>
           <td>{{ book.fiction ? 'Yes' : 'No' }}</td>
-          <td>{{ sources[book.source] }}</td>
+          <td><a href="search.php?source={{ book.source }}">{{ sources[book.source] }}</a></td>
           <td>{{ book.stars }}</td>
         </tr>
       {% endfor %}
