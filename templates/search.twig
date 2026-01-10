@@ -1,0 +1,36 @@
+{% extends 'base.twig' %}
+{% block content %}
+  <h2>Search</h2>
+  <p>Only books matching all search parameters will be returned, e.g. searching by title and author will only return books that have a matching title <strong>and</strong> a matching author.</p>
+  <form action="/search.php" method="get">
+    <p>
+        <label for="title">Title</label>
+        <input id="title" type="search" name="title" value="{{ title }}">
+    </p>
+    <button type="submit">Search</button>
+  </form>
+  {% if books|length > 0 %}
+    <table>
+        <thead>
+        <tr>
+            <th>Title</th>
+            <th>Authors</th>
+            <th>Year Finished</th>
+            <th>Stars</th>
+        </tr>
+        </thead>
+        <tbody>
+        {% for book in books %}
+            <tr>
+            <td>{{ book.title }}</td>
+            <td>{{ book.author_names }}</td>
+            <td>{{ book.year_finished }}</td>
+            <td>{{ book.stars }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+  {% else %}
+    <p>No books found matching your search criteria.</p>
+  {% endif %}
+{% endblock %}
