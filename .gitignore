@@ -1,4 +1,4 @@
 deploy.sh
-htdocs/books.db
+books.db
 
 /vendor/
