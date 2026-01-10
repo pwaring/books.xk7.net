@@ -2,11 +2,15 @@
 
 declare(strict_types=1);
 
+use Symfony\Component\HttpFoundation\Request;
+
 require_once __DIR__ . '/../config.php';
+
+$request = Request::createFromGlobals();
 
 $books = [];
 
-$title = $_GET['title'] ?? '';
+$title = $request->query->getString('title');
 
 $whereClauses = [];
 $placeholders = [];
@@ -19,8 +23,11 @@ if (strlen($title) > 0) {
 if (count($whereClauses) > 0) {
     $sql = <<<SQL
         SELECT
+            b.id,
             b.title,
             b.year_finished,
+            b.fiction,
+            b.source,
             b.stars,
             (
                 SELECT

@@ -16,6 +16,8 @@
             <th>Title</th>
             <th>Authors</th>
             <th>Year Finished</th>
+            <th>Fiction</th>
+            <th>Source</th>
             <th>Stars</th>
         </tr>
         </thead>
@@ -25,6 +27,8 @@
             <td>{{ book.title }}</td>
             <td>{{ book.author_names }}</td>
             <td>{{ book.year_finished }}</td>
+            <td>{{ book.fiction ? 'Yes' : 'No' }}</td>
+            <td>{{ sources[book.source] }}</td>
             <td>{{ book.stars }}</td>
             </tr>
         {% endfor %}
