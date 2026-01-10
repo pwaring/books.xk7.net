@@ -1,0 +1,21 @@
+{
+    "name": "pwaring/books.xk7.net",
+    "description": "Books website",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Paul Waring",
+            "email": "paul@xk7.net"
+        }
+    ],
+    "config": {
+        "platform": {
+            "php": "8.3"
+        }
+    },
+    "require": {
+        "twig/twig": "^3.15",
+        "twig/intl-extra": "^3.22"
+    }
+}
