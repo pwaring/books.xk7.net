@@ -11,6 +11,7 @@ $request = Request::createFromGlobals();
 $books = [];
 
 $title = $request->query->getString('title');
+$source = $request->query->getString('source');
 
 $whereClauses = [];
 $placeholders = [];
@@ -18,6 +19,13 @@ $placeholders = [];
 if (strlen($title) > 0) {
     $whereClauses[] = "b.title LIKE '%' || :title || '%'";
     $placeholders['title'] = $title;
+}
+
+if (strlen($source) > 0) {
+    if (isset($sources[$source])) {
+        $whereClauses[] = "b.source = :source";
+        $placeholders['source'] = $source;
+    }
 }
 
 if (count($whereClauses) > 0) {
@@ -52,5 +60,6 @@ $twig->display(
     [
         'books' => $books,
         'title' => $title,
+        'source' => $source,
     ]
 );

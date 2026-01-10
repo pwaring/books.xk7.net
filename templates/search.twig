@@ -7,6 +7,15 @@
         <label for="title">Title</label>
         <input id="title" type="search" name="title" value="{{ title }}">
     </p>
+    <p>
+        <label for="source">Source</label>
+        <select id="source" name="source">
+            <option value=""></option>
+            {% for key, value in sources %}
+                <option value="{{ key }}" {% if key is same as source %}selected{% endif %}>{{ value }}</option>
+            {% endfor %}
+        </select>
+    </p>
     <button type="submit">Search</button>
   </form>
   {% if books|length > 0 %}
