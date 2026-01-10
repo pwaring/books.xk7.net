@@ -33,3 +33,13 @@ $twig = new Environment(
     ]
 );
 $twig->addExtension(new IntlExtension());
+
+$sources = [
+    'personal' => 'Personal choice',
+    'book_club_mcrsf' => 'Book club (Manchester Sci-fi)',
+    'book_club_pabc' => 'Book club (Manchester Post Apocalyptic)',
+    'work_insurance' => 'Work (Insurance)',
+    'book_club_buc' => 'Book club (Bury Unitarian Church)',
+    'book_club_walking' => 'Book club (Walking)',
+    'present' => 'Present',
+];

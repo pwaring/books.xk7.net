@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/../config.php';
 
-$sql = 'SELECT * FROM books ORDER BY id DESC LIMIT 10';
 $sql = <<<SQL
     SELECT
+        b.id,
         b.title,
         b.year_finished,
         b.stars,

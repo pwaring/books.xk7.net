@@ -1,0 +1,24 @@
+{% extends 'base.twig' %}
+{% block content %}
+  <h2>{{ book.title }}</h2>
+  <table>
+    <tbody>
+        <tr>
+            <th>Authors</th>
+            <td>{{ book.author_names }}</td>
+        </tr>
+        <tr>
+            <th>Stars</th>
+            <td>{{ book.stars }} out of 5</td>
+        </tr>
+        <tr>
+            <th>Source</th>
+            <td>{{ sources[book.source] }}</td>
+        </tr>
+    </tbody>
+  </table>
+  {% if book.review %}
+    <h3>Review</h3>
+    <p>{{ book.review }}</p>
+  {% endif %}
+{% endblock %}
