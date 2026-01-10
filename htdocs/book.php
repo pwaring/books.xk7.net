@@ -19,6 +19,7 @@ if ($id) {
             b.id,
             b.title,
             b.year_finished,
+            b.fiction,
             b.source,
             b.stars,
             b.review,

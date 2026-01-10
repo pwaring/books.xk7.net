@@ -8,6 +8,7 @@
         <th>Title</th>
         <th>Authors</th>
         <th>Year Finished</th>
+        <th>Fiction</th>
         <th>Source</th>
         <th>Stars</th>
       </tr>
@@ -18,6 +19,7 @@
           <td><a href="book.php?id={{ book.id }}">{{ book.title }}</a></td>
           <td>{{ book.author_names }}</td>
           <td>{{ book.year_finished }}</td>
+          <td>{{ book.fiction ? 'Yes' : 'No' }}</td>
           <td>{{ sources[book.source] }}</td>
           <td>{{ book.stars }}</td>
         </tr>
